@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FuelBack - Shell Fuel Gift Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="logo-wrap">
+        <svg class="fb-logo" viewBox="0 0 64 48" width="54" height="40">
+          <path d="M10 30 C8 16, 24 6, 38 12 C28 14, 22 22, 22 32 Z" fill="#1e9e49"/>
+          <circle cx="42" cy="20" r="10" fill="#f7b916"/>
+          <text x="42" y="24" font-size="11" font-weight="bold" fill="#1a6b2f" text-anchor="middle">₹</text>
+          <path d="M18 38 C28 30, 44 30, 56 38 C44 36, 30 36, 18 38 Z" fill="#f26522"/>
+        </svg>
+        <span class="logo-text">Fuel<span>Back</span></span>
+      </div>
+
+      <div class="lang-switch">
+        <button class="lang active" onclick="setLang('EN')">EN</button>
+        <button class="lang" onclick="setLang('FR')">FR</button>
+        <button class="lang" onclick="setLang('ES')">ES</button>
+      </div>
+
+      <button class="sign-in-btn">Sign In</button>
+      <div class="balance-pill">Rs. 0</div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-section">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#777" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" value="Shell Fuel" placeholder="Search gift cards..." />
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      Home <span>›</span> Gift Cards <span>›</span> Fuel &amp; Auto <span>›</span> <strong>Shell Fuel Gift Card</strong>
+    </div>
+
+    <!-- Hero Card -->
+    <section class="hero-card">
+      <div class="limited-badge">
+        <span class="green-dot"></span> LIMITED PERIOD OFFER
+      </div>
+
+      <h1 class="hero-title">
+        Shell Fuel Gift Card<br />
+        <span class="orange-text">with Rebate Cashback</span>
+      </h1>
+
+      <p class="hero-desc">
+        Fuel up anywhere in India. Buy a Shell gift card, apply for the rebate card and get extra value back on every litre — delivered to your doorstep.
+      </p>
+
+      <div class="cashback-pill">
+        ◆ 4.5% FuelBack Cashback
+      </div>
+
+      <div class="hero-tags">
+        <div class="tag-pill">⛽ Valid at 600+ Shell pumps</div>
+        <div class="tag-pill">🚚 Free delivery</div>
+      </div>
+
+      <button class="cta-orange-btn" onclick="openModal()">
+        CLAIM REBATE CARD <span>→</span>
+      </button>
+
+      <div class="urgency-text">Only 37 cards left today</div>
+
+      <!-- Shell Gift Card Graphic -->
+      <div class="shell-card-visual">
+        <div class="shell-card-top">
+          <div class="shell-logo">
+            <svg viewBox="0 0 64 64" width="58" height="58">
+              <path d="M32 6 L50 18 L44 52 Q32 59 20 52 L14 18 Z" fill="#ffd200" stroke="#e03a1b" stroke-width="3.5"/>
+              <path d="M32 16 L34 36 L30 36 Z" fill="#e03a1b"/>
+              <path d="M32 38 L22 26 M32 38 L42 26 M32 42 L18 36 M32 42 L46 36 M32 45 L22 46 M32 45 L42 46" stroke="#e03a1b" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="shell-title-block">
+            <div class="shell-brand">SHELL</div>
+            <div class="shell-sub">FUEL GIFT CARD</div>
+            <div class="shell-line"></div>
+          </div>
+        </div>
+        <div class="shell-card-bottom">
+          <div class="gift-label">GIFT CARD</div>
+          <div class="gift-amount" id="visualCardAmount">Rs. 1,000</div>
+          <div class="gift-number">xxxx xxxx xxxx 8421</div>
+        </div>
+        <div class="card-chip">
+          <div class="chip-line"></div>
+          <div class="chip-line"></div>
+          <div class="chip-line"></div>
+        </div>
+        <div class="zingoy-tag">ZINGOY • INDIA</div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="card-progress-bar">
+        <div class="prog-orange"></div>
+        <div class="prog-white"></div>
+        <div class="prog-green"></div>
+      </div>
+
+      <!-- Image Gallery Box -->
+      <div class="gallery-box">
+        <div class="main-thumb-card">
+          <div class="shell-card-visual small-preview">
+            <div class="shell-card-top">
+              <div class="shell-logo">
+                <svg viewBox="0 0 64 64" width="44" height="44">
+                  <path d="M32 6 L50 18 L44 52 Q32 59 20 52 L14 18 Z" fill="#ffd200" stroke="#e03a1b" stroke-width="3.5"/>
+                  <path d="M32 16 L34 36 L30 36 Z" fill="#e03a1b"/>
+                </svg>
+              </div>
+              <div class="shell-title-block">
+                <div class="shell-brand">SHELL</div>
+                <div class="shell-sub">FUEL GIFT CARD</div>
+                <div class="shell-line"></div>
+              </div>
+            </div>
+            <div class="shell-card-bottom">
+              <div class="gift-label">GIFT CARD</div>
+              <div class="gift-amount">Rs. 1,000</div>
+              <div class="gift-number">xxxx xxxx xxxx 8421</div>
+            </div>
+            <div class="card-chip">
+              <div class="chip-line"></div>
+              <div class="chip-line"></div>
+              <div class="chip-line"></div>
+            </div>
+            <div class="zingoy-tag">ZINGOY • INDIA</div>
+          </div>
+        </div>
+
+        <div class="thumb-row">
+          <div class="thumb-item active">
+            <div class="mini-card">
+              <span>SHELL</span>
+              <small>Rs. 1,000</small>
+            </div>
+          </div>
+          <div class="thumb-item">
+            <svg viewBox="0 0 64 64" width="32" height="32">
+              <path d="M32 6 L50 18 L44 52 Q32 59 20 52 L14 18 Z" fill="#ffd200" stroke="#e03a1b" stroke-width="4"/>
+            </svg>
+          </div>
+          <div class="thumb-item">
+            <div class="post-icon">
+              <div class="post-top"></div>
+              <div class="post-box">INDIA POST</div>
+            </div>
+          </div>
+          <div class="thumb-item">
+            <div class="pump-icon">
+              <div class="pump-body"></div>
+              <div class="pump-hose"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-row">
+          <div class="trust-pill">🔒 100% Secure</div>
+          <div class="trust-pill">⚡ Instant Code</div>
+          <div class="trust-pill">🧾 GST Invoice</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Details & Denomination Card -->
+    <section class="product-card">
+      <div class="product-top-row">
+        <div class="fuel-auto-label">
+          <svg viewBox="0 0 64 64" width="20" height="20">
+            <path d="M32 6 L50 18 L44 52 Q32 59 20 52 L14 18 Z" fill="#ffd200" stroke="#e03a1b" stroke-width="4"/>
+          </svg>
+          FUEL &amp; AUTO
+        </div>
+        <div class="in-stock-badge">IN STOCK</div>
+      </div>
+
+      <h2 class="product-title">Shell Fuel Gift Card</h2>
+
+      <div class="rating-row">
+        <div class="stars">★★★★★ <span class="rating-val">4.3 / 5 · 2,486 ratings</span></div>
+        <div class="verified-seller">✓ Verified seller</div>
+      </div>
+
+      <div class="price-row">
+        <div class="price-left">
+          <span class="main-price" id="mainPrice">Rs. 1,000</span>
+          <span class="old-price" id="oldPrice">Rs. 1,050</span>
+          <span class="save-badge">SAVE 5%</span>
+        </div>
+        <div class="cashback-green" id="cashbackText">+ Rs. 45 cashback</div>
+      </div>
+
+      <div class="denom-label">SELECT DENOMINATION</div>
+
+      <div class="denom-grid">
+        <button class="denom-btn" onclick="selectDenom(500, 22, this)">
+          <strong>Rs. 500</strong>
+          <span>+Rs. 22</span>
+        </button>
+        <button class="denom-btn active" onclick="selectDenom(1000, 45, this)">
+          <strong>Rs. 1,000</strong>
+          <span>+Rs. 45</span>
+        </button>
+        <button class="denom-btn" onclick="selectDenom(2000, 90, this)">
+          <strong>Rs. 2,000</strong>
+          <span>+Rs. 90</span>
+        </button>
+        <button class="denom-btn" onclick="selectDenom(5000, 225, this)">
+          <strong>Rs. 5,000</strong>
+          <span>+Rs. 225</span>
+        </button>
+      </div>
+
+      <button class="apply-orange-btn" onclick="openModal()">
+        APPLY FOR REBATE CARD
+      </button>
+
+      <button class="buy-outline-btn" onclick="openModal()">
+        Buy Gift Card
+      </button>
+
+      <div class="rebate-info-box">
+        <strong>◆ Rebate Card Offer:</strong> Apply for the Shell Rebate Card and get your physical card couriered free of cost. Approval usually takes 24–48 hours.
+      </div>
+    </section>
+
+    <!-- Blue Cashback Banner -->
+    <section class="blue-cashback-card">
+      <h3>Instant FuelBack Cashback</h3>
+      <div class="big-percent">
+        <span class="yellow">4.5%</span> <span class="back-text">back</span>
+      </div>
+      <p class="credited-text">
+        Credited to your FuelBack wallet within 24 hours of purchase.
+      </p>
+
+      <ul class="blue-bullets">
+        <li>No minimum order value</li>
+        <li>Works with UPI, Paytm, cards &amp; net banking</li>
+        <li>Cashback usable on 3,000+ brands</li>
+        <li>Refer a friend — earn Rs. 100 extra</li>
+      </ul>
+
+      <button class="yellow-claim-btn" onclick="openModal()">
+        CLAIM MY REBATE CARD
+      </button>
+
+      <div class="delivery-note">
+        * Rebate card delivery via India Post / BlueDart · 3–7 working days
+      </div>
+    </section>
+
+    <!-- Product Details Table -->
+    <section class="details-card">
+      <h3>Product details</h3>
+      <div class="detail-row">
+        <span>Card type</span>
+        <strong>Fuel gift card</strong>
+      </div>
+      <div class="detail-row">
+        <span>Validity</span>
+        <strong>12 months from issue</strong>
+      </div>
+      <div class="detail-row">
+        <span>Redeemable at</span>
+        <strong>Shell outlets across India</strong>
+      </div>
+      <div class="detail-row">
+        <span>Partially redeemable</span>
+        <strong>Yes</strong>
+      </div>
+      <div class="detail-row">
+        <span>Shipping</span>
+        <strong class="green-text">Free · pan-India</strong>
+      </div>
+      <div class="detail-row">
+        <span>Support</span>
+        <strong>1800-123-4567</strong>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+      <div class="how-sub">HOW IT WORKS</div>
+      <h3 class="how-title">Get your rebate card in 3 easy steps</h3>
+
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-icon">
+          <div class="pump-large">
+            <div class="pump-top"></div>
+            <div class="pump-body-y"></div>
+            <div class="pump-nozzle"></div>
+          </div>
+        </div>
+        <h4>Fill the application</h4>
+        <p>Enter your full name, delivery address and email ID in the claim form.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-icon">
+          <div class="mini-shell-card">
+            <span>SHELL</span>
+            <small>Rs. 1,000</small>
+          </div>
+        </div>
+        <h4>Get verified</h4>
+        <p>Our team verifies your application within 24–48 working hours.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-icon">
+          <div class="post-large">
+            <div class="post-bar"></div>
+            <div class="post-body">INDIA POST</div>
+          </div>
+        </div>
+        <h4>Wait for the courier</h4>
+        <p>Your rebate fuel card is dispatched by India Post / BlueDart — 3–7 days.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="dark-footer">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="logo-text">Fuel<span>Back</span></span>
+        </div>
+        <p class="footer-desc">
+          FuelBack Rewards &amp; Cashback — India's trusted fuel gift card and rebate platform.
+        </p>
+        <div class="social-pills">
+          <span>f</span><span>X</span><span>YouTube</span><span>Instagram</span><span>WhatsApp</span><span>Telegram</span>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="f-col">
+          <h5>SHOP</h5>
+          <a href="#">Gift Cards</a>
+          <a href="#">Fuel &amp; Auto</a>
+          <a href="#">Fashion</a>
+          <a href="#">Travel</a>
+        </div>
+        <div class="f-col">
+          <h5>COMPANY</h5>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="f-col">
+          <h5>SUPPORT</h5>
+          <a href="#">Help Center</a>
+          <a href="#">Track Order</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Refund Policy</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        FuelBack India • © 2025 FuelBack Rewards Pvt. Ltd.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Popup -->
+  <div class="modal-overlay" id="rebateModal">
+    <div class="modal-box">
+      <div class="modal-top-bar">
+        <div class="modal-orange-bar"></div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">×</button>
+
+      <div class="modal-tag">■ REBATE CARD APPLICATION</div>
+      <h2 class="modal-title">Claim your Shell Fuel Rebate Card</h2>
+      <p class="modal-sub">
+        Fill in your details — the card is couriered to your address free of cost.
+      </p>
+
+      <div class="modal-selected-product">
+        <div class="mini-shell-thumb">
+          <span>SHELL</span>
+        </div>
+        <div class="selected-info">
+          <strong>Shell Fuel Gift Card</strong>
+          <small id="modalDenomText">Denomination Rs. 1,000</small>
+        </div>
+        <div class="selected-cashback" id="modalCashback">+Rs. 45</div>
+      </div>
+
+      <form id="claimForm" onsubmit="submitForm(event)">
+        <label>FULL NAME *</label>
+        <input type="text" id="fullName" placeholder="e.g. Rahul Sharma" required />
+
+        <label>DELIVERY ADDRESS *</label>
+        <textarea id="address" rows="3" placeholder="House / flat no., street, area, city, state, PIN code" required></textarea>
+
+        <label>EMAIL *</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <button type="submit" class="modal-submit-btn">
+          SUBMIT APPLICATION
+        </button>
+      </form>
+
+      <p class="modal-disclaimer">
+        Your details are used only for rebate card dispatch.<br />
+        Delivery by India Post / BlueDart · 3–7 working days.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
